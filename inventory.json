@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "sku": "TSHIRT-BLK-M",
+      "name": "Black T-Shirt - Medium",
+      "stock": 6,
+      "reorder_level": 10
+    },
+    {
+      "sku": "JEANS-BLU-32",
+      "name": "Blue Jeans - 32",
+      "stock": 25,
+      "reorder_level": 15
+    },
+    {
+      "sku": "SHOES-RED-9",
+      "name": "Red Sneakers - Size 9",
+      "stock": 3,
+      "reorder_level": 5
+    }
+  ]
+}
